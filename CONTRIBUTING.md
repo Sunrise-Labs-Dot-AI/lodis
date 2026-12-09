@@ -38,7 +38,7 @@ packages/
   core/         # Schema, types, confidence engine, LLM abstraction
   mcp-server/   # MCP server + CLI entry point (published to npm)
   dashboard/    # Next.js localhost dashboard
-  landing/      # lodis.ai landing page
+  landing/      # getengrams.com landing page
 ```
 
 ## Branch Conventions

@@ -27,7 +27,7 @@ The following are in scope:
 - `@lodis/core` — schema, confidence engine, LLM abstraction, crypto
 - `lodis` (npm) — MCP server and CLI
 - `@lodis/dashboard` — Next.js web dashboard
-- `@lodis/landing` — lodis.ai landing page
+- `@lodis/landing`: getengrams.com landing page
 
 The following are **out of scope**:
 - Data stored in your local `~/.lodis/` directory — this is local-only by design and under your control

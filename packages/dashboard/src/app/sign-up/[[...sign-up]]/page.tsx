@@ -32,7 +32,7 @@ export default function SignUpPage() {
           <p className="text-[var(--text-dim)] text-xs">
             Prefer local?{" "}
             <a
-              href="https://lodis.ai"
+              href="https://getengrams.com"
               className="text-[var(--text-muted)] hover:text-[var(--text)] transition-colors underline underline-offset-2"
             >
               Run Lodis on your own machine

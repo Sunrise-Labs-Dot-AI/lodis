@@ -10,7 +10,7 @@
     "url": "https://github.com/Sunrise-Labs-Dot-AI/lodis.git",
     "directory": "packages/dashboard"
   },
-  "homepage": "https://lodis.ai",
+  "homepage": "https://getengrams.com",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

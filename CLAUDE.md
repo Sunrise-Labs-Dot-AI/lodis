@@ -4,7 +4,7 @@
 
 - **Name:** Lodis (from 'lode' — a vein of knowledge)
 - **npm:** `@sunriselabs/lodis` (published, v0.6.0); `@lodis/core`, `@lodis/dashboard`, `@lodis/landing` (workspace packages)
-- **Domain:** lodis.ai
+- **Domain:** getengrams.com (landing). The hosted dashboard and MCP stay on app.lodis.ai (app.getengrams.com redirects there). lodis.ai and www.lodis.ai now serve a different product.
 - **GitHub:** Sunrise-Labs-Dot-AI/lodis
 - **License:** MIT — Copyright (c) 2026 Sunrise Labs
 - **Tagline:** Universal, portable memory layer for AI agents with a consumer-grade control surface
@@ -65,7 +65,7 @@ lodis/
 │   ├── core/             # @lodis/core — schema, types, confidence engine, LLM abstraction, crypto, context-packing, entity profiles, reranker
 │   ├── mcp-server/       # lodis (npm) — MCP server + CLI entry point
 │   ├── dashboard/        # @lodis/dashboard — Next.js dashboard + hosted MCP route (/api/mcp)
-│   └── landing/          # @lodis/landing — lodis.ai landing page
+│   └── landing/          # @lodis/landing: getengrams.com landing page
 ├── modal/                # Modal reference rerank service (rerank_app.py + README.md)
 ├── scripts/              # Benchmark + diagnostic scripts (stage-a-diagnostic.mjs, stage-b-rerank-benchmark.mjs)
 ├── handoff-*.md          # Build handoff documents (gitignored)

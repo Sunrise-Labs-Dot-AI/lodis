@@ -4,9 +4,9 @@
   "description": "Universal, portable memory layer for AI agents. Bundles the Lodis MCP server plus skills that teach agents to retrieve context, capture durable facts, onboard a new user, and wrap a session into memory.",
   "author": {
     "name": "Sunrise Labs",
-    "url": "https://lodis.ai"
+    "url": "https://getengrams.com"
   },
-  "homepage": "https://lodis.ai",
+  "homepage": "https://getengrams.com",
   "repository": "https://github.com/Sunrise-Labs-Dot-AI/lodis",
   "license": "MIT",
   "keywords": ["memory", "mcp", "agents", "knowledge-graph", "context", "ai"],

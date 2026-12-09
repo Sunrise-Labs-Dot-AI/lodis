@@ -25,7 +25,7 @@ Durable memory is now CENTRAL. It lives at `~/Documents/sunrise-ai-os/memory/` a
 - `packages/core/` (`@lodis/core`): schema, types, confidence engine, search, embeddings, context-packing. The data and retrieval core.
 - `packages/mcp-server/` (`@sunriselabs/lodis`): the published MCP server and CLI. The product entry point.
 - `packages/dashboard/` (`@lodis/dashboard`): Next.js dashboard and the hosted `/api/mcp` route. Deploys to Vercel.
-- `packages/landing/` (`@lodis/landing`): lodis.ai marketing site. Deploys to Vercel.
+- `packages/landing/` (`@lodis/landing`): Lodis marketing site at getengrams.com. Deploys to Vercel (project `lodis`). lodis.ai now belongs to a different product; the hosted MCP and dashboard stay on app.lodis.ai.
 - `packages/shared-ui/`: CSS tokens and primitives shared by landing and dashboard.
 - `scripts/`: one-off benchmark, migration, and diagnostic scripts run by hand against local or hosted data.
 - `modal/`: paused Modal reference rerank service (rollback reference only).

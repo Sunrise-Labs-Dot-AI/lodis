@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://getengrams.com"),
+  alternates: { canonical: "/" },
   title: "Lodis | Universal AI Memory Layer",
   description:
     "A universal memory layer for AI agents. Searchable, correctable, portable. Install once, remember everywhere.",
@@ -10,6 +12,7 @@ export const metadata: Metadata = {
     description:
       "A universal memory layer for AI agents. Searchable, correctable, portable. Install once, remember everywhere.",
     siteName: "Lodis",
+    url: "https://getengrams.com",
     type: "website",
   },
 };

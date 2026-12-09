@@ -50,7 +50,7 @@
     "url": "git+https://github.com/Sunrise-Labs-Dot-AI/lodis.git",
     "directory": "packages/mcp-server"
   },
-  "homepage": "https://lodis.ai",
+  "homepage": "https://getengrams.com",
   "author": "Sunrise Labs <hello@sunriselabs.ai>",
   "dependencies": {
     "@huggingface/transformers": "^3.4.2",
